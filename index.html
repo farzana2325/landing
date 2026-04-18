@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DocReserv — Prenez rendez-vous en ligne</title>
+  <!-- ✅ Bootstrap CSS (NOUVEAU) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/css/bootstrap.min.css">
+  <!-- ✅ Google Fonts — Poppins (NOUVEAU) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons (NOUVEAU) --> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11/font/bootstrap-icons.css">
+  <!-- Ton CSS perso — toujours EN DERNIER --> <link rel="stylesheet" href="css/style.css"> </head>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="#">
+      <i class="bi bi-heart-pulse-fill"></i> DocReserv
+    </a>
+    <div class="d-flex gap-3">
+      <a href="#how-it-works" class="nav-link">Comment ça marche</a>
+      <a href="#" class="btn btn-primary rounded-pill px-4">Connexion</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="hero-section text-white text-center">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+
+        <h1 class="display-5 fw-bold mb-3">
+          Prenez rendez-vous avec votre médecin
+          <span class="text-warning"> en quelques clics 🏥</span>
+        </h1>
+
+        <p class="lead mb-4">
+          Disponible 24h/24, 7j/7 — Trouvez un médecin près de chez vous
+          et réservez en moins d'une minute.
+        </p>
+
+        <a href="#how-it-works"
+           class="btn btn-light btn-lg rounded-pill px-5 fw-semibold">
+          Prendre rendez-vous →
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- code a "How it works" section -->
+<section id="how-it-works" class="hiw-section">
+  <div class="container">
+
+    <!-- Titre de section -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Comment ça marche ?</h2>
+      <p class="text-muted">Prenez rendez-vous en 3 étapes simples</p>
+    </div>
+
+    <!-- Les 3 cartes -->
+    <div class="row g-4">
+
+      <!-- Carte 1 -->
+      <div class="col-md-4">
+        <div class="hiw-card text-center p-4">
+          <div class="hiw-icon mx-auto mb-3">
+            <i class="bi bi-search fs-3 text-primary"></i>
+          </div>
+          <span class="badge bg-primary mb-2">Étape 1</span>
+          <h5 class="fw-semibold">Cherchez un médecin</h5>
+          <p class="text-muted">
+            Recherchez par spécialité, ville ou disponibilité.
+          </p>
+        </div>
+      </div>
+
+      <!-- Carte 2 -->
+      <div class="col-md-4">
+        <div class="hiw-card text-center p-4">
+          <div class="hiw-icon mx-auto mb-3">
+            <i class="bi bi-calendar-check fs-3 text-primary"></i>
+          </div>
+          <span class="badge bg-primary mb-2">Étape 2</span>
+          <h5 class="fw-semibold">Choisissez un créneau</h5>
+          <p class="text-muted">
+            Consultez les disponibilités en temps réel.
+          </p>
+        </div>
+      </div>
+
+      <!-- Carte 3 -->
+      <div class="col-md-4">
+        <div class="hiw-card text-center p-4">
+          <div class="hiw-icon mx-auto mb-3">
+            <i class="bi bi-check-circle fs-3 text-primary"></i>
+          </div>
+          <span class="badge bg-primary mb-2">Étape 3</span>
+          <h5 class="fw-semibold">Confirmez votre RDV</h5>
+          <p class="text-muted">
+            Recevez une confirmation par e-mail ou SMS.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- code a footer -->
+<footer class="footer-section">
+  <div class="container">
+
+    <!-- Colonnes du footer -->
+    <div class="row g-4 mb-4">
+
+      <!-- Colonne 1 : Logo + description -->
+      <div class="col-md-5">
+        <h5 class="text-white fw-bold mb-3">
+          <i class="bi bi-heart-pulse-fill text-danger"></i> DocReserv
+        </h5>
+        <p class="text-secondary">
+          La plateforme de réservation médicale en ligne.
+          Simple, rapide et disponible 24h/24.
+        </p>
+      </div>
+
+      <!-- Colonne 2 : Navigation -->
+      <div class="col-md-3">
+        <h6 class="text-white fw-semibold mb-3">Navigation</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">Accueil</a></li>
+          <li><a href="#how-it-works" class="footer-link">Comment ça marche</a></li>
+          <li><a href="#" class="footer-link">Connexion</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 3 : Contact -->
+      <div class="col-md-4">
+        <h6 class="text-white fw-semibold mb-3">Contact</h6>
+        <ul class="list-unstyled">
+          <li class="footer-link">
+            <i class="bi bi-envelope me-2"></i>contact@docreserv.fr
+          </li>
+          <li class="footer-link mt-2">
+            <i class="bi bi-telephone me-2"></i>+33 1 23 45 67 89
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Ligne de séparation -->
+    <hr class="border-secondary">
+
+    <!-- Bas du footer -->
+    <div class="d-flex justify-content-between align-items-center py-3">
+      <p class="text-secondary mb-0">
+        © 2024 DocReserv — Tous droits réservés
+      </p>
+      <div class="d-flex gap-3">
+        <a href="#" class="text-secondary">
+          <i class="bi bi-facebook fs-5"></i>
+        </a>
+        <a href="#" class="text-secondary">
+          <i class="bi bi-linkedin fs-5"></i>
+        </a>
+        <a href="#" class="text-secondary">
+          <i class="bi bi-twitter fs-5"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
